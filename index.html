@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        :root{
+            --primary-color: #bc6c25;
+            --secondary-color:#dda15e;
+            --tertiary-color: #fefae0;
+            --more-color: #ede0d4;
+            --rang1-color: #FCF8F8;
+            --rang2-color: #FBEFEF;
+            --rang3-color: #F9DFDF;
+            --rang4-color: #F5AFAF;
+            --rang5-color: #FFCDC9;
+            --rang6-color: #FDACAC;
+            --rang7-color: #FD7979;
+            --rang8-color: #B77466; 
+            /* --primary-color:#8E6F5E;
+            --secondary-color:#C8B6A6;
+            --accent-color:#EDE0D4;
+            --highlight-color:#B07D62;
+            --text-color:#3E2C2C; */
+        }
+        body{
+            background-color: var(--rang2-color);
+            /* background-color: var(--primary-color); */
+            /* background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsmi93MSf9YdgjakEqUxp4pUWe6zzAH-TDzw&s" ); */
+        }
+
+    /* header */
+        header{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 10px;
+            font-size: 1.5rem;
+            position: sticky;
+            
+            height: auto;
+            padding: 10px;
+            text-align: center;
+            width: 100%;
+            background-color: var(--rang1-color);
+            color: var(--rang8-color);
+            /* background-color: var(--secondary-color);
+            color: var(--text-color); */
+        }
+        .signin{
+            color: white;
+            height: 30px;
+            font-size: 20px;
+            background-color: var(--rang8-color);
+            border: var(--primary-color);
+            /* background-color: var(--secondary-color);
+            border: var(--highlight-color); */
+        }
+        
+        .symbol span{
+            padding-right: 1rem;
+
+        }
+
+    /* article */
+    
+        /* Home */
+        .home{
+            position: relative;
+            height: 500px;
+            width: fit-content;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        /* Marquee */
+        marquee{
+            background-color: var(--rang3-color);
+            color: var(--rang8-color)
+        }
+        /* Links */
+        a{
+            text-decoration: none;  
+            color: inherit;            
+        }
+        a:hover{
+            text-decoration: underline;
+            transition: 0.5s ease-in-out;
+        }
+        /* Category */
+        .card span{
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        .card {
+        background: var(--rang3-color);
+        border-radius: 15px;
+        padding: 1.5rem;
+        margin: 1.5rem auto;
+        box-shadow: 0 4px 10px rgba(205, 17, 17, 0.48);
+        width: 100%;
+        transition: transform 0.3s ease;
+        box-shadow: 0.3s ease;
+        }
+        .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+        .card-title {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        text-align: center;
+        color: var(--rang8-color);
+        position: relative;
+        }
+        .card-title span {
+        border-bottom: 3px solid var(--rang8-color);
+        padding-bottom: 3px;
+        }
+       .genre-main {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1rem;
+        }
+        .genre-items {
+        background: var(--rang2-color);
+        border-radius: 10px;
+        padding: 1rem;
+        transition: 0.3s, transform 0.3s;
+        }
+        .genre-items:hover {
+        background: var(--rang4-color);
+        transform: translateY(-3px);
+        }
+        .genre-items h4 {
+        color: var(--rang7-color);
+        margin-bottom: 0.5rem;
+        }
+        .genre-items a {
+        text-decoration: none;
+        }
+        .genre-descrpition p {
+        color: var(--rang8-color);
+        font-size: 0.9rem;
+        }
+        /* About */
+        .about-main{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--rang8-color);
+        }
+        .About h2{
+            color: var(--rang8-color);
+        }
+        /* Feedbacks */
+        .feedbacks h2{
+            color: var(--rang8-color);
+        }
+        form{
+            display: grid;
+            grid-template-columns: 2fr 2fr;
+            color: var(--rang8-color);
+            justify-content: center;
+            align-items: center;
+            padding-left: 20vw;
+        }
+        input{
+
+        }
+        button{
+            color: var(--rang2-color);
+            height: 30px;
+            font-size: 20px;
+            background-color: var(--rang4-color);
+            border: var(--primary-color);
+        }
+
+
+    /* footer */
+        footer{
+            /* background-color: black;
+            color: white; */
+            background-color: var(--rang1-color);
+            color: var(--rang8-color);
+            display:grid;
+            grid-template-columns: 2.4fr 2.4fr 2.4fr 2.4fr 2.4fr;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            padding-left: 7px;
+            }
+        .brand{
+            font-size: 20px;
+            font-weight: bold;
+            padding-right: 10px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            padding-left: 7px;
+            }
+        .data{
+            font-size: 20px;
+            font-weight: bold;
+            padding-right: 10px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+        aside{
+            padding-left: 7px;
+        }
+    </style>
+</head>
+<body class="container-fluid">
+
+<!-- HEADER -->
+    <header>
+
+        <div class="head">
+            <span class="bi-book"></span>
+            <span><strong>ShelfSpace</strong></span>
+        </div>
+
+        <div class="filters">
+            <nav>
+                <span><a href="#Home">Home |</a></span>
+                <span><a href="#Category">Category |</a></span>
+                <span><a href="#Wishlist">Wishlist |</a></span>
+                <span><a href="#About">About |</a></span>
+                <span><a href="#Contact">Contact us</a></span>
+            </nav>
+        </div>
+
+        <div class="symbol">
+            <nav>
+            <span class="bi-search"></span></button>
+            <span class="bi-cart"></span></button>
+            <button class="signin"><a href="">Sign in</a></button>
+            </nav>
+        </div>
+
+    </header>
+
+<!-- ARTICLE -->
+    <article>
+
+        <marquee>
+            <span class="bi bi-lightning-fill"></span>
+            <span>HAPPY HOLIDAY DEALS ON EVERYTHING</span>
+            <span class="bi bi-lightning-fill"></span>
+        </marquee>
+
+        <div class="Home" id="Home">
+            <img src="./ShelfSpace1.png" alt="ShelfSpace" width="100%">
+        </div>
+
+        <div class="Category" id="Category">
+        <div class="Container">
+            <div class="card">
+                <h3 class="card-title"><span>Categories for You</span></h3>
+                <div class="genre-main">
+                    <div class="genre-items">
+                        <h4>All</h4>
+                        <img src="https://www.bookgeeks.in/wp-content/uploads/2020/06/Best-Indian-Books-by-Indian-Authors-1-1024x768.jpg" alt="All" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Science</h4>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLTrJ3VsvoRqvo0wC6XprWsPOtkDcYEeXCGQ&s" alt="Science" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Rom-Com</h4>
+                        <img src="https://m.media-amazon.com/images/I/717vv88IHBL._UF1000,1000_QL80_.jpg" alt="Rom-Com" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Moral</h4>
+                        <img src="https://m.media-amazon.com/images/I/71FINh58cEL._AC_UF1000,1000_QL80_.jpg" alt="Moral" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Fiction</h4>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDNk47xkCb1JWDtwT9jOnakRGZ2eJS4o9LvQ&s" alt="All" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Hindi-Novel</h4>
+                        <img src="https://m.media-amazon.com/images/I/71+oHMoJ8cL.jpg" alt="All" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Thrill</h4>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHnRBXq6O8c6fnSrZ5WV_bO7RSHRH-RlkGg&s" alt="Thrill" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Mystery</h4>
+                        <img src="https://assets.brightspot.abebooks.a2z.com/dims4/default/24dc5fd/2147483647/strip/true/crop/300x451+0+9/resize/253x380!/quality/90/?url=http%3A%2F%2Fabebooks-brightspot.s3.us-west-2.amazonaws.com%2F66%2F88%2F6f3ee717225071ede5ef887c4320%2Farthur-conan-doyle.jpg" alt="Mystery" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Biography</h4>
+                        <img src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1696989545i/127441416._UX160_.jpg" alt="Biography" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Self-help</h4>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKVHkyHXhQ60xclPFUCf4OY9kTSj8C49WZWw&s" alt="Self-help" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>History</h4>
+                        <img src="https://m.media-amazon.com/images/I/71OXQZezcnL._AC_UF1000,1000_QL80_.jpg" alt="History" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Travel</h4>
+                        <img src="https://www.berghahnbooks.com/covers/DiBellaLong.jpg" alt="Travel" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Kids-StoryBooks</h4>
+                        <img src="https://m.media-amazon.com/images/I/81URX1ygMvL.jpg" alt="Kids-StoryBooks" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Spirituality</h4>
+                        <img src="https://m.media-amazon.com/images/I/91theNTQyZL._UF1000,1000_QL80_.jpg" alt="Spirituality" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Essay</h4>
+                        <img src="https://arihantbooks.com/cdn/shop/files/9789327193558.jpg?v=1722936159" alt="Essay" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>
+                    <div class="genre-items">
+                        <h4>Poetry</h4>
+                        <img src="https://cdn.kobo.com/book-images/f52b1b41-90a3-450b-b427-fe57e57352b8/1200/1200/False/petals-of-healing-a-poetry-book-for-women-about-self-love-and-healing-from-toxic-relationships.jpg" alt="Poetry" height="300px" width="200px">
+                        <div class="genre-descrpition">
+                        <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, maxime.</p> -->
+                        </div>
+                    </div>    
+                </div>
+            </div>   
+        </div>
+        </div>
+
+        <div class="About" id="About">
+            <div class="card">
+            <div class="about-main">
+                <div class="aboutme">
+                <h2>About Me</h2>
+                I m Arpita Awasthi, Student at Physics Wallah Institute of Innovation, Lucknow Campus, Uttar Pradesh. I made this WebPage entirely using HTML and CSS. This is ShelfSpace, from this Page one can purchase whatever book they want.  
+                <!-- Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio rem sapiente quod nam, pariatur itaque quaerat laudantium ut esse fugit? -->
+                </div>
+                <div class="photome">
+                <img src="./arpita.png" alt="maker" height="200px">
+                </div>
+            </div>
+            </div>
+        </div>
+
+        
+        <div class="feedbacks" id="feedbacks">
+            <div class="card">
+            <center>
+            <h2>Give your Valuable Feedbacks</h2>
+            </center>
+            <form action="" method="post">
+                <div class="form1">
+                NAME: <br>
+                <input type="text" placeholder="Enter Your Name"> 
+                <br><br>
+                EMAIL:  <br>
+                <input type="email" placeholder="Enter Your Email">
+                </div>
+                <div class="form2">
+                <fieldset>
+                <legend>Your Feedbacks</legend>
+                <textarea name="" id="" cols="20" rows="5"></textarea>
+                </fieldset>
+                <button>Submit</button>
+                </div>
+                
+            </form>
+            
+            </div>
+        </div>
+    </article>
+
+<!-- FOOTER -->
+    <footer>
+            <div class="Contact" id="Contact">
+                <div class="brand">ShelfSpace</div>
+                <aside>
+                <span class="bi bi-facebook"></span>
+                <span class="bi bi-youtube"></span>
+                <span class="bi bi-instagram"></span>
+                <span class="bi bi-twitter"></span>
+                </aside>
+            </div>
+            <div>
+                <div class="data">SUPPORT</div>
+                <span>Contact us</span><br>
+                <span>FAQs</span><br>
+                <span>Size guide</span><br>
+                <span>Shopping and returns</span><br>
+            </div>
+            <div>
+                <div class="data">SHOP</div>
+                <span>Book's shopping</span><br>
+                <span>Fiction's shopping</span><br>
+                <span>Science's shopping</span><br>
+                <span>Discounts</span><br>
+            </div>
+            <div>
+                <div class="data">COMPANY</div>
+                <span>Our story</span><br>
+                <span>Career</span><br>
+                <span>Terms & condition</span><br>
+                <span>Privacy policy</span><br>
+            </div>
+            <div>
+                <div class="data">CONTACT US</div>
+                <span>shelfspace@gmail.com</span><br>
+                <span>1234567890</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html> 
